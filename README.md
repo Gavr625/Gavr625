@@ -3,9 +3,14 @@
 I build quant trading systems, AI agents, and full-stack apps — and I'm starting to
 open-source the reusable pieces.
 
-**🟢 Featured — [polypulse](https://github.com/Gavr625/polypulse):** a real-time
-Polymarket order-book feed over WebSocket that never freezes (heartbeat + PONG-aware
-watchdog + REST fallback). In-memory reads at 0 ms; the feed self-heals.
+**🟢 Open source**
+
+- **[polypulse](https://github.com/Gavr625/polypulse)** — a real-time Polymarket
+  order-book feed over WebSocket that never freezes (heartbeat + watchdog + REST
+  fallback); 0 ms in-memory reads. `pip install polypulse`
+- **[avellaneda-stoikov](https://github.com/Gavr625/avellaneda-stoikov)** — a rigorous
+  Avellaneda–Stoikov optimal market-making solver (PDE value function + adverse
+  selection). `pip install avellaneda-stoikov`
 
 **What I build**
 
@@ -21,5 +26,5 @@ watchdog + REST fallback). In-memory reads at 0 ms; the feed self-heals.
 
 **Tech:** Python · asyncio · numpy · TypeScript / React / Next.js · Kotlin · LLMs (Claude)
 
-**Now:** turning battle-tested private infra into clean, tested, documented OSS —
-polypulse is the first; more on the way.
+**Now:** turning battle-tested private trading infra into clean, tested, documented
+OSS — two libraries shipped, more on the way.
